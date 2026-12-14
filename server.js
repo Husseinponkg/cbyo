@@ -32,5 +32,5 @@ app.use('/report',reportrouter);
 app.use('/media',mediarouter);
 
 app.listen(port,'0.0.0.0',()=>{
-    console.log(`server is running on port ${port}`);
+    console.log(`server is running on port http://localhost:${port}`);
 });
